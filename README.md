@@ -1,4 +1,4 @@
-Create a blazor web app using following steps
+# Create a blazor web app using following steps
 
 Open powershell/CMD
 1. write dotnet new blazor -o BlazerSample
